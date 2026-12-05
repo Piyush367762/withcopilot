@@ -1,0 +1,1 @@
+{"task_success": 0.95, "tool_f1": 0.95, "safety": 1.0, "latency_p95_ms": 5000, "judge_mean": 4.0, "avg_steps_max": 4.5}
